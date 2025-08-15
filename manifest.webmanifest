@@ -1,0 +1,21 @@
+{
+  "name": "AI Travel Planner",
+  "short_name": "TravelPlanner",
+  "description": "A static AI-powered travel planner to generate multi-day itineraries.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1a202c",
+  "theme_color": "#1a202c",
+  "icons": [
+    {
+      "src": "/assets/icons/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/assets/icons/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}

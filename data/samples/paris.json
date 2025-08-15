@@ -1,0 +1,33 @@
+{
+  "city": "Paris",
+  "country": "France",
+  "attractions": [
+    { "id": "p-a-1", "name": "Eiffel Tower", "lat": 48.8584, "lon": 2.2945, "tags": ["history", "art", "adventure", "family"] },
+    { "id": "p-a-2", "name": "Louvre Museum", "lat": 48.8606, "lon": 2.3376, "tags": ["history", "art", "family"] },
+    { "id": "p-a-3", "name": "Notre-Dame Cathedral", "lat": 48.8530, "lon": 2.3499, "tags": ["history", "art"] },
+    { "id": "p-a-4", "name": "Montmartre", "lat": 48.8867, "lon": 2.3431, "tags": ["art", "adventure", "food"] },
+    { "id": "p-a-5", "name": "Sainte-Chapelle", "lat": 48.8554, "lon": 2.3450, "tags": ["history", "art"] },
+    { "id": "p-a-6", "name": "Musée d'Orsay", "lat": 48.8600, "lon": 2.3266, "tags": ["history", "art"] },
+    { "id": "p-a-7", "name": "Luxembourg Gardens", "lat": 48.8462, "lon": 2.3372, "tags": ["nature", "family"] },
+    { "id": "p-a-8", "name": "Palace of Versailles", "lat": 48.8049, "lon": 2.1204, "tags": ["history", "art", "nature"] },
+    { "id": "p-a-9", "name": "Disneyland Paris", "lat": 48.8722, "lon": 2.7758, "tags": ["adventure", "family"] }
+  ],
+  "restaurants": [
+    { "id": "p-r-1", "name": "Le Jules Verne", "lat": 48.8580, "lon": 2.2942, "tags": ["food"], "budget": "high" },
+    { "id": "p-r-2", "name": "L'As du Fallafel", "lat": 48.8552, "lon": 2.3592, "tags": ["food"], "budget": "low" },
+    { "id": "p-r-3", "name": "Bouillon Chartier", "lat": 48.8718, "lon": 2.3434, "tags": ["food", "history"], "budget": "medium" },
+    { "id": "p-r-4", "name": "Septime", "lat": 48.8521, "lon": 2.3802, "tags": ["food"], "budget": "high" },
+    { "id": "p-r-5", "name": "Breizh Café", "lat": 48.8603, "lon": 2.3621, "tags": ["food", "family"], "budget": "medium" }
+  ],
+  "hotels": [
+    { "id": "p-h-1", "name": "The Ritz Paris", "lat": 48.8679, "lon": 2.3275, "tags": [], "budget": "high" },
+    { "id": "p-h-2", "name": "Generator Paris", "lat": 48.8792, "lon": 2.3693, "tags": [], "budget": "low" },
+    { "id": "p-h-3", "name": "Hôtel de la Tamise", "lat": 48.8646, "lon": 2.3312, "tags": [], "budget": "medium" }
+  ],
+  "tips": [
+    "Buy a carnet of metro tickets to save money.",
+    "Be aware of pickpockets in tourist-heavy areas.",
+    "Try a 'formule' or 'menu du jour' for a good value lunch.",
+    "Many museums are free on the first Sunday of the month."
+  ]
+}

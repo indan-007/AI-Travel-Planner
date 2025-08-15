@@ -1,0 +1,33 @@
+{
+  "city": "New York",
+  "country": "USA",
+  "attractions": [
+    { "id": "ny-a-1", "name": "Statue of Liberty", "lat": 40.6892, "lon": -74.0445, "tags": ["history", "family"] },
+    { "id": "ny-a-2", "name": "Central Park", "lat": 40.785091, "lon": -73.968285, "tags": ["nature", "family", "adventure"] },
+    { "id": "ny-a-3", "name": "Empire State Building", "lat": 40.7484, "lon": -73.9857, "tags": ["history", "adventure", "family"] },
+    { "id": "ny-a-4", "name": "The Metropolitan Museum of Art", "lat": 40.7794, "lon": -73.9632, "tags": ["art", "history"] },
+    { "id": "ny-a-5", "name": "Times Square", "lat": 40.7580, "lon": -73.9855, "tags": ["adventure"] },
+    { "id": "ny-a-6", "name": "Brooklyn Bridge", "lat": 40.7061, "lon": -73.9969, "tags": ["history", "adventure", "nature"] },
+    { "id": "ny-a-7", "name": "9/11 Memorial & Museum", "lat": 40.7115, "lon": -74.0125, "tags": ["history"] },
+    { "id": "ny-a-8", "name": "The Museum of Modern Art (MoMA)", "lat": 40.7614, "lon": -73.9776, "tags": ["art"] },
+    { "id": "ny-a-9", "name": "Coney Island", "lat": 40.5749, "lon": -73.9857, "tags": ["adventure", "family"] }
+  ],
+  "restaurants": [
+    { "id": "ny-r-1", "name": "Katz's Delicatessen", "lat": 40.7222, "lon": -73.9874, "tags": ["food", "history"], "budget": "medium" },
+    { "id": "ny-r-2", "name": "Joe's Pizza", "lat": 40.7306, "lon": -74.0018, "tags": ["food"], "budget": "low" },
+    { "id": "ny-r-3", "name": "Per Se", "lat": 40.7684, "lon": -73.9826, "tags": ["food"], "budget": "high" },
+    { "id": "ny-r-4", "name": "Shake Shack", "lat": 40.7415, "lon": -73.9881, "tags": ["food", "family"], "budget": "low" },
+    { "id": "ny-r-5", "name": "Sylvia's Restaurant", "lat": 40.8101, "lon": -73.9450, "tags": ["food", "history"], "budget": "medium" }
+  ],
+  "hotels": [
+    { "id": "ny-h-1", "name": "The Plaza", "lat": 40.7645, "lon": -73.9745, "tags": [], "budget": "high" },
+    { "id": "ny-h-2", "name": "The Jane Hotel", "lat": 40.7383, "lon": -74.0084, "tags": [], "budget": "low" },
+    { "id": "ny-h-3", "name": "Arlo SoHo", "lat": 40.7259, "lon": -74.0083, "tags": [], "budget": "medium" }
+  ],
+  "tips": [
+    "Use the subway to get around; it's the fastest and cheapest way.",
+    "Buy a MetroCard to use the subway and buses.",
+    "Tipping is customary (15-20%) in restaurants, bars, and taxis.",
+    "Wear comfortable shoes; you'll be doing a lot of walking."
+  ]
+}

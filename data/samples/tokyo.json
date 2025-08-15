@@ -1,0 +1,33 @@
+{
+  "city": "Tokyo",
+  "country": "Japan",
+  "attractions": [
+    { "id": "t-a-1", "name": "Senso-ji Temple", "lat": 35.7148, "lon": 139.7967, "tags": ["history", "art", "family"] },
+    { "id": "t-a-2", "name": "Meiji Jingu Shrine", "lat": 35.6764, "lon": 139.6993, "tags": ["history", "nature"] },
+    { "id": "t-a-3", "name": "Shibuya Crossing", "lat": 35.6595, "lon": 139.7005, "tags": ["adventure"] },
+    { "id": "t-a-4", "name": "Tokyo Skytree", "lat": 35.7101, "lon": 139.8107, "tags": ["adventure", "family"] },
+    { "id": "t-a-5", "name": "Ghibli Museum", "lat": 35.7060, "lon": 139.5701, "tags": ["art", "family"] },
+    { "id": "t-a-6", "name": "teamLab Borderless", "lat": 35.6586, "lon": 139.7755, "tags": ["art", "adventure"] },
+    { "id": "t-a-7", "name": "Shinjuku Gyoen National Garden", "lat": 35.6852, "lon": 139.7100, "tags": ["nature", "family"] },
+    { "id": "t-a-8", "name": "Tsukiji Outer Market", "lat": 35.6655, "lon": 139.7708, "tags": ["food", "adventure"] },
+    { "id": "t-a-9", "name": "Akihabara Electric Town", "lat": 35.6997, "lon": 139.7713, "tags": ["adventure"] }
+  ],
+  "restaurants": [
+    { "id": "t-r-1", "name": "Sukiyabashi Jiro", "lat": 35.6726, "lon": 139.7634, "tags": ["food"], "budget": "high" },
+    { "id": "t-r-2", "name": "Ichiran Ramen", "lat": 35.6585, "lon": 139.7013, "tags": ["food"], "budget": "low" },
+    { "id": "t-r-3", "name": "Sushi Saito", "lat": 35.6698, "lon": 139.7319, "tags": ["food"], "budget": "high" },
+    { "id": "t-r-4", "name": "Tonki", "lat": 35.6338, "lon": 139.7212, "tags": ["food", "history"], "budget": "medium" },
+    { "id": "t-r-5", "name": "Kawaii Monster Cafe", "lat": 35.6705, "lon": 139.7042, "tags": ["food", "family"], "budget": "medium" }
+  ],
+  "hotels": [
+    { "id": "t-h-1", "name": "Park Hyatt Tokyo", "lat": 35.6857, "lon": 139.6913, "tags": [], "budget": "high" },
+    { "id": "t-h-2", "name": "Book And Bed Tokyo", "lat": 35.7310, "lon": 139.7150, "tags": [], "budget": "low" },
+    { "id": "t-h-3", "name": "Shinjuku Granbell Hotel", "lat": 35.6944, "lon": 139.7078, "tags": [], "budget": "medium" }
+  ],
+  "tips": [
+    "Get a Suica or Pasmo card for easy travel on trains and subways.",
+    "Japan is a cash-based society, so always carry some yen.",
+    "Stand on the left side of escalators in Tokyo.",
+    "Don't tip; it's not customary and can be seen as rude."
+  ]
+}
